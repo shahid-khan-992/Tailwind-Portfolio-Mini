@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+    <title>Portfolio Website</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-900">
+    <div class="px-10 md:px-30">
+        <!-- Navbar -->
+        <nav class="flex justify-between items-center h-24">
+            <!-- Logo -->
+            <a id="logo" href="#" class="text-sky-500 text-3xl font-bold border-2 border-sky-500 px-2 py-1 focus:outline-0 z-10">S.</a>
+
+            <!-- Desktop Menu -->
+             <ul class="md:flex hidden space-x-10">
+                <li>
+                    <a href="#" class="text-sky-500">Home</a>
+                </li>
+                <li>
+                    <a href="#" class="text-white hover:text-sky-500">My Intro</a>
+                </li>
+                <li>
+                    <a href="#" class="text-white hover:text-sky-500">Services</a>
+                </li>
+                <li>
+                    <a href="#" class="text-white hover:text-sky-500">Portfolio</a>
+                </li>
+                <li>
+                    <a href="#" class="text-white hover:text-sky-500">Blog</a>
+                </li>
+                <li>
+                    <a href="#" class="text-white bg-sky-500 px-6 py-2 rounded-full border-2 border-sky-500 hover:bg-sky-600">Hire Me</a>
+                </li>
+             </ul>
+
+             <!-- Hamburger -->
+             <a href="#" id="burger" class="text-white text-2xl md:hidden">
+                <i class="fa-solid fa-bars"></i>
+             </a>
+        </nav>
+        <!-- Hero Section -->
+        
+        <section class="flex md:flex-row flex-col justify-between">
+            <div class="pt-12 md:pt-25">
+                <span class="text-white text-xl">👋 Hi, I am</span>
+                <h1 class="text-sky-500 text-6xl md:text-7xl font-bold font-serif my-2">Shahid Ayyub</h1>
+                <h2 class="text-sky-400 font-bold uppercase text-xl md:text-2xl">Web Designer / Developer</h2>
+                <p class="text-gray-400 max-w-lg mt-6 mb-10">
+                    I am web developer and designer, crafting responsive, user-friendly website that combine functionality with creative design to deliver seamless digital experience.
+                </p>
+                <div class="space-x-4">
+                    <a href="#" class="text-white bg-sky-500 px-6 py-2 rounded-full border-2 border-sky-500 hover:bg-sky-600">Download CV</a>
+                    <a href="#" class="text-white px-6 py-2 rounded-full border-2 border-sky-500 hover:bg-sky-600">Contact Me</a>
+                </div>
+            </div>
+            <div class="glow mt-10 md:mt-0 md:w-1/2 w-full relative">
+                <!-- Glow Effect -->
+                <div class="absolute right-0 bottom-0 w-[80%] h-[80%] bg-[#44a1c5] rounded-full blur-[60px] -z-10"></div>
+                <img src="./images/main.png" class="object-cover w-full h-auto rounded-b-[50%]">
+              </div>
+        </section>
+
+        <!-- Mobile Menu -->
+        <ul id="list" class="flex flex-col justify-center items-center space-y-10 md:hidden bg-sky-500 absolute top-0 bottom-0 left-0 w-60 transform -translate-x-full transition:translate duration-300">
+            <li>
+                <a href="#" class="text-slate-900">Home</a>
+            </li>
+            <li>
+                <a href="#" class="text-white hover:text-slate-900">My Intro</a>
+            </li>
+            <li>
+                <a href="#" class="text-white hover:text-slate-900">Services</a>
+            </li>
+            <li>
+                <a href="#" class="text-white hover:text-slate-900">Portfolio</a>
+            </li>
+            <li>
+                <a href="#" class="text-white hover:text-slate-900">Blog</a>
+            </li>
+            <li>
+                <a href="#" class="text-white bg-sky-600 px-6 py-2 rounded-full border-2 border-sky-500 hover:bg-sky-700">Hire Me</a>
+            </li>
+         </ul>
+    </div>
+
+
+    <!-- Javascript -->
+    <script>
+
+        const list = document.getElementById("list");
+        const burger = document.getElementById("burger");
+        const bars = document.querySelector(".fa-bars");
+        const logo = document.getElementById("logo");
+
+
+        burger.addEventListener("click", ()=>{
+
+            list.classList.toggle("translate-x-0")
+            bars.classList.toggle("fa-xmark")
+            logo.classList.toggle("text-slate-900")
+            logo.classList.toggle("border-slate-900")
+
+        })
+
+    </script>
+</body>
+</html>
