@@ -29,4 +29,4 @@ cd Tailwind-Portfolio-Mini
 
 **Shahid Ayyub** – UI Developer / Front-End Web Designer
 
-[GitHub](https://github.com/shahid-khan-992) · [LinkedIn](https://www.linkedin.com/in/shahid-khan-843baa317)
+[GitHub](https://github.com/shahid-khan-992) · [LinkedIn](https://www.linkedin.com/in/shahid-khan-2a4203446)
